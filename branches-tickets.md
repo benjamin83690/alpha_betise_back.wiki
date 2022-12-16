@@ -12,7 +12,7 @@
 * une fois le dev effectuer si aucun commit sur sa branche n'a encore été fait :
 > - `git add .`
 > - `git commit -m"description du dev , ex: 1-creation-entity-user"`
-> - `git push -u origin 1-creation-entity-user`
+> - `git push -u origin` suivie du nom de la branche: 1-creation-entity-user
 
 * Si un ou des précédents commits ont été effectué il faut les squash: 
 > - `git rebase -i HEAD~n`       ------> n= numero de commit a remonter
