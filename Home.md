@@ -1,4 +1,4 @@
 Welcome to the alpha_betise_back wiki!
 
-* [branches-tickets](https://github.com/benjamin83690/alpha_betise_back/wiki/branches-tickets
+* [branches-tickets](https://github.com/benjamin83690/alpha_betise_back/wiki/branches-tickets)
 * [schema_bdd](https://github.com/benjamin83690/alpha_betise_back/wiki/schema_bdd)
