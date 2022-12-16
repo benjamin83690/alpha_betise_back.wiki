@@ -8,7 +8,7 @@ Il y a maintenant la possibilité de créer directement via trello son ticket su
 * L'issue aura toute les infos concernant le ticket pris sur Trello, a savoir le nom de la branche son numéro, ses taches etc..
 * Je peux donc créer ma branche directement via cette issue
 ![image](https://user-images.githubusercontent.com/55503103/208207994-48f39608-7b1e-44cf-ad25-dbf1ee77019c.png)
-* laisser tel quel ensuite, a la limite vérifier en cliquant sur change branch source pour voir si master est bien sélectionné mais ca devrait être le cas par default.
+* laisser tel quel ensuite, a la limite vérifier en cliquant sur **change branch source** pour voir si master est bien sélectionné mais ca devrait être le cas par default.
 * une pop-up apparait et copier coller les commandes dans le terminal eclipse ou vscode  
 
 ***
