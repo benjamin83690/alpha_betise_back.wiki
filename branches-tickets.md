@@ -11,7 +11,7 @@
  ----> ex: `git checkout -b 1-creation-entity-user`
 * une fois le dev effectuer si aucun commit sur sa branche n'a encore été fait :
 > - `git add .`
-> - `git commit -m"description du dev , ex: 1-creation-entity-user"`
+> - `git commit -m"nom de la branche, description du dev"`
 > - `git push -u origin` suivie du nom de la branche: 1-creation-entity-user
 
 * Si un ou des précédents commits ont été effectué il faut les squash: 
