@@ -11,7 +11,6 @@
 * une fois le dev effectuer si aucun commit sur sa branche n'a encore été fait :
 > - `git add .`
 > - `git commit -m"description du dev , ex: 1-creation-entity-user"`
-> - `git push`
 > - `git push -u origin 1-creation-entity-user`
 
 * Si un ou des précédents commits ont été effectué il faut les squash: 
