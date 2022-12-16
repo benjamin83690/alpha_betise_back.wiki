@@ -1,3 +1,18 @@
+
+#Nouveauté:
+ ## Création d'une issue sur github via Trello:
+
+Il y a maintenant la possibilité de créer directement via trello son ticket sur github, je detail: 
+* Sur Trello lorsque je met mon ticket dans la colone "En cours" une issue est créé sur github
+![image](https://user-images.githubusercontent.com/55503103/208205768-558ff660-de90-4174-bca1-6fe0e837e137.png)
+* L'issue aura toute les infos concernant le ticket pris sur Trello, a savoir le nom de la branche son numéro, ses taches etc..
+* Je peux donc créer ma branche directement via cette issue
+![image](https://user-images.githubusercontent.com/55503103/208207994-48f39608-7b1e-44cf-ad25-dbf1ee77019c.png)
+* laisser tel quel ensuite, a la limite vérifier en cliquant sur change branch source pour voir si master est bien sélectionné mais ca devrait être le cas par default.
+* une pop-up apparait et copier coller les commandes dans le terminal eclipse ou vscode  
+
+***
+
 # Création d'un ticket :
 * Numéro du ticket-description-de-la-fonctionnalité  ex: 1-creation-entity-user
 * Description du ticket si besoin
