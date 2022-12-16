@@ -4,7 +4,8 @@
 * Découper le ticket en plusieurs tache si besoin (plus facile pour dev et pour review les PR)
 
 # Création de la branche :
-* Créer sa branche en partant de master (prod), se placer sur master et taper : 
+* Créer sa branche en partant de master (prod), se placer sur master et taper :
+ - git checkout master pour se placer sur master
  - git checkout -b suivis du numéro-nom-du-ticket
  ----> ex: `git checkout -b 1-creation-entity-user`
 * une fois le dev effectuer si aucun commit sur sa branche n'a encore été fait :
