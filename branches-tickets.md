@@ -18,6 +18,10 @@ Il y a maintenant la possibilité de créer directement via trello son ticket su
 * Description du ticket si besoin
 * Découper le ticket en plusieurs tache si besoin (plus facile pour dev et pour review les PR)
 
+
+***
+
+
 # Création de la branche :
 * Créer sa branche en partant de master (prod), se placer sur master et taper :
  - `git checkout master` pour se placer sur master
