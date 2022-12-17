@@ -1,5 +1,5 @@
 
-#Nouveauté:
+# Nouveauté :
  ## Création d'une issue sur github via Trello:
 
 Il y a maintenant la possibilité de créer directement via trello son ticket sur github, je detail: 
